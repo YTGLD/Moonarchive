@@ -1,0 +1,10 @@
+{
+  "item.moonarchive.blood_scarf": "污血红巾",
+  "item.moonarchive.blood_scarf.string.1": "使附近驯服生物伤害提升35%",
+  "item.moonarchive.blood_scarf.string.2": "当附近没有驯服生物时提高「家主 · 关刀」100%攻击力",
+
+
+  "item.moonarchive.guan_sword": "家主·关刀",
+  "item.moonarchive.guan_sword.string.1": "根据附近驯服生物数量获得攻击力加成，每只20%，最大100%",
+  "item.moonarchive.guan_sword.string.2": "当使用该武器攻击生物时将会使所有驯服生物优先攻击该生物"
+}

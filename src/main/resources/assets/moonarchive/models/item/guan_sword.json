@@ -1,0 +1,15 @@
+{
+  "parent": "item/handheld",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "moonarchive:item/guan_sword_handheld"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "moonarchive:item/guan_sword_gui"
+    },
+    "fixed": {
+      "parent": "moonarchive:item/guan_sword_gui"
+    }
+  }
+}
